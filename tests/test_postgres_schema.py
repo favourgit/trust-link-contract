@@ -3,6 +3,8 @@ import unittest
 from pathlib import Path
 
 
+import utils.transport
+import utils.session
 ROOT = Path(__file__).resolve().parents[1]
 SCHEMA = (ROOT / "database/postgres/schema.sql").read_text(encoding="utf-8")
 COMPOSE = (ROOT / "docker-compose.yml").read_text(encoding="utf-8")
